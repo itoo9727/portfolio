@@ -1,0 +1,7 @@
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.group { padding: 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); transition: border-color .3s, transform .4s var(--ease);
+  &:hover { border-color: var(--accent); transform: translateY(-6px); }
+  h3 { margin: 0 0 1.5rem; font-size: 1.5rem; display: flex; flex-direction: column; gap: 1.5rem; }
+  &__n { font-family: var(--mono); font-size: .8rem; color: var(--accent); font-weight: 400; }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem;
+    li { font-size: .95rem; padding: .4rem .9rem; border: 1px solid var(--border); border-radius: 999px; color: var(--text); } } }

@@ -1,0 +1,37 @@
+<section id="experiencia" class="section">
+  <div class="container">
+    <div appReveal><p class="eyebrow">02 / Experiencia laboral</p><h2 class="title">Donde estoy aprendiendo.</h2></div>
+
+    <article class="job" appReveal [revealDelay]="100">
+      <header class="job__head">
+        <div>
+          <h3>{{ e.role }}</h3>
+          <p class="job__company">{{ e.company }}</p>
+        </div>
+        <span class="job__period">{{ e.period }}</span>
+      </header>
+      <p class="job__summary">{{ e.summary }}</p>
+
+      <div class="job__cols">
+        <div>
+          <h4>Qué hago</h4>
+          <ul>@for (t of e.tasks; track t) { <li>{{ t }}</li> }</ul>
+        </div>
+        <div>
+          <h4>Qué he conseguido</h4>
+          <ul>@for (r of e.results; track r) { <li>{{ r }}</li> }</ul>
+        </div>
+      </div>
+
+      <ul class="tags">@for (s of e.stack; track s) { <li>{{ s }}</li> }</ul>
+      <p class="job__note">{{ e.note }}</p>
+    </article>
+
+    <aside class="ref" appReveal [revealDelay]="200" aria-label="Referencia profesional">
+      <p class="eyebrow">Referencia</p>
+      <p class="ref__name">{{ ref.name }}</p>
+      <p class="ref__detail">{{ ref.detail }}</p>
+      <a class="ref__mail" [href]="'mailto:' + ref.email">{{ ref.email }}</a>
+    </aside>
+  </div>
+</section>

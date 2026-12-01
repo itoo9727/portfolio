@@ -1,0 +1,10 @@
+<section id="proyectos" class="section">
+  <div class="container">
+    <div appReveal><p class="eyebrow">04 / Proyectos</p><h2 class="title">Lo que he construido.</h2></div>
+    <div class="grid">
+      @for (p of projects; track p.name; let i = $index) {
+        <div appReveal [revealDelay]="i * 120"><app-project-card [project]="p" /></div>
+      }
+    </div>
+  </div>
+</section>

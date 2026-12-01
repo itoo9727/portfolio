@@ -1,0 +1,5 @@
+.contact { text-align: center; padding: clamp(3rem, 8vw, 6rem) 1.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: calc(var(--radius) * 1.5);
+  background-image: radial-gradient(circle at 50% 0%, rgba(196,244,90,.14), transparent 60%);
+  &__big { font-size: clamp(3rem, 12vw, 9rem); line-height: .95; letter-spacing: -.05em; margin: 0 0 1.5rem; }
+  &__mail { display: inline-block; font-size: clamp(1.1rem, 3vw, 1.8rem); color: var(--accent); border-bottom: 2px solid transparent; word-break: break-all; transition: border-color .3s; &:hover { border-color: var(--accent); } }
+  &__links { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; } }

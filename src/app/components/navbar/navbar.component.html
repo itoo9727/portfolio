@@ -1,0 +1,11 @@
+<header class="nav" [class.nav--scrolled]="scrolled()" [class.nav--open]="open()">
+  <div class="container nav__inner">
+    <a class="logo" href="#inicio" aria-label="Ir al inicio" (click)="close()">{{ initials }}<span>.</span></a>
+    <button class="burger" type="button" [attr.aria-expanded]="open()" aria-controls="menu" aria-label="Abrir menú" (click)="toggle()"><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      @for (l of links; track l.href) {
+        <a [href]="l.href" (click)="close()">{{ l.label }}</a>
+      }
+    </nav>
+  </div>
+</header>

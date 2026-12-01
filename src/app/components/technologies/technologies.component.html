@@ -1,0 +1,13 @@
+<section id="habilidades" class="section">
+  <div class="container">
+    <div appReveal><p class="eyebrow">03 / Habilidades y tecnologías</p><h2 class="title">Mi stack.</h2></div>
+    <div class="groups">
+      @for (g of groups; track g.title; let i = $index) {
+        <div class="group" appReveal [revealDelay]="i * 100">
+          <h3><span class="group__n">0{{ i + 1 }}</span>{{ g.title }}</h3>
+          <ul>@for (t of g.items; track t) { <li>{{ t }}</li> }</ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>

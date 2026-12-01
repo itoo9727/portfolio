@@ -1,0 +1,18 @@
+.job { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.25rem, 4vw, 2.5rem);
+  &__head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: .75rem;
+    h3 { margin: 0; font-size: clamp(1.4rem, 4vw, 2rem); } }
+  &__company { margin: .2rem 0 0; color: var(--accent); font-weight: 500; }
+  &__period { font-family: var(--mono); font-size: .8rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: .3rem .8rem; }
+  &__summary { color: var(--muted); font-size: 1.05rem; margin: 1.2rem 0 1.5rem; max-width: 70ch; }
+  &__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 1.5rem;
+    h4 { margin: 0 0 .8rem; font-family: var(--mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+    ul { margin: 0; padding-left: 1.1rem; color: var(--muted); li { margin-bottom: .6rem; &::marker { color: var(--accent); } } } }
+  &__note { margin: 1.2rem 0 0; font-size: .85rem; color: var(--muted); font-style: italic; } }
+.tags { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0;
+  li { font-family: var(--mono); font-size: .75rem; padding: .25rem .7rem; border: 1px solid var(--border); border-radius: 999px; color: var(--accent); } }
+.ref { margin-top: 1.5rem; padding: 1.5rem clamp(1.25rem, 4vw, 2.5rem); border: 1px dashed var(--border); border-radius: var(--radius);
+  .eyebrow { margin-bottom: .6rem; }
+  &__name { margin: 0; font-size: 1.3rem; font-weight: 500; }
+  &__detail { margin: .2rem 0 .8rem; color: var(--muted); }
+  &__mail { color: var(--accent); word-break: break-all; border-bottom: 1px solid transparent; &:hover { border-color: var(--accent); } } }
+@media (max-width: 768px) { .job__cols { grid-template-columns: 1fr; gap: 1.5rem; } }
